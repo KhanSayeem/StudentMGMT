@@ -1,0 +1,9 @@
+@SchoolMgmt.Api_HostAddress = http://localhost:5027
+
+GET {{SchoolMgmt.Api_HostAddress}}/api/students
+Accept: application/json
+
+###
+
+GET {{SchoolMgmt.Api_HostAddress}}/api/subjects/search?query=math
+Accept: application/json

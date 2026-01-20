@@ -1,0 +1,17 @@
+  Determining projects to restore...
+  Restored C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Bll\SchoolMgmt.Bll.csproj (in 5.28 sec).
+  Restored C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\SchoolMgmt.Api.csproj (in 5.28 sec).
+  Restored C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Dal\SchoolMgmt.Dal.csproj (in 5.28 sec).
+  SchoolMgmt.Dal -> C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Dal\bin\Debug\net8.0\SchoolMgmt.Dal.dll
+  SchoolMgmt.Bll -> C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Bll\bin\Debug\net8.0\SchoolMgmt.Bll.dll
+C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\Program.cs(10,18): error CS1061: 'IServiceCollection' does not contain a definition for 'AddOpenApi' and no accessible extension method 'AddOpenApi' accepting a first argument of type 'IServiceCollection' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\SchoolMgmt.Api.csproj]
+C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\Program.cs(28,9): error CS1061: 'WebApplication' does not contain a definition for 'MapOpenApi' and no accessible extension method 'MapOpenApi' accepting a first argument of type 'WebApplication' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\SchoolMgmt.Api.csproj]
+
+Build FAILED.
+
+C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\Program.cs(10,18): error CS1061: 'IServiceCollection' does not contain a definition for 'AddOpenApi' and no accessible extension method 'AddOpenApi' accepting a first argument of type 'IServiceCollection' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\SchoolMgmt.Api.csproj]
+C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\Program.cs(28,9): error CS1061: 'WebApplication' does not contain a definition for 'MapOpenApi' and no accessible extension method 'MapOpenApi' accepting a first argument of type 'WebApplication' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Hi\Documents\GitHub\Miscellanious\MVC APP\School MGMT\SchoolMgmt.Api\SchoolMgmt.Api.csproj]
+    0 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:12.07

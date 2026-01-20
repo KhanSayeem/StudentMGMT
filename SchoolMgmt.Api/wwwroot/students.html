@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Students - School Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>School Manager</h1>
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="students.html" class="active">Students</a>
+                <a href="subjects.html">Subjects</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Add Student</h2>
+                <form id="create-student-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="grade">Grade / Class</label>
+                        <input type="text" id="grade" name="grade" placeholder="e.g. 10th Grade" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="isFeesPaid">Fees Paid?</label>
+                        <select id="isFeesPaid" name="isFeesPaid">
+                            <option value="false">No</option>
+                            <option value="true">Yes</option>
+                        </select>
+                    </div>
+                    <button type="submit">Add Student</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Students List</h2>
+                <div id="students-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Grade/Class</th>
+                                <th>Fees Paid</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="students-table-body">
+                            <!-- Students will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for Assign Grade -->
+    <div id="grade-modal" class="card hidden"
+        style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 400px; box-shadow: 0 4px 6px rgba(0,0,0,0.2); border: 1px solid var(--border-color); z-index: 1000;">
+        <h3>Assign Grade</h3>
+        <br>
+        <form id="assign-grade-form">
+            <input type="hidden" id="grade-student-id">
+            <div class="form-group">
+                <label for="grade-subject">Subject ID</label>
+                <input type="number" id="grade-subject" required>
+            </div>
+            <div class="form-group">
+                <label for="grade-value">Grade (0-100)</label>
+                <input type="number" id="grade-value" min="0" max="100" step="0.01" required>
+            </div>
+            <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
+                <button type="button" class="secondary" onclick="closeGradeModal()">Cancel</button>
+                <button type="submit">Assign</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Modal for Edit Student -->
+    <div id="edit-student-modal" class="card hidden"
+        style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 400px; box-shadow: 0 4px 6px rgba(0,0,0,0.2); border: 1px solid var(--border-color); z-index: 1000;">
+        <h3>Edit Student</h3>
+        <br>
+        <form id="edit-student-form">
+            <input type="hidden" id="edit-student-id">
+            <div class="form-group">
+                <label for="edit-name">Name</label>
+                <input type="text" id="edit-name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="edit-grade">Grade / Class</label>
+                <input type="text" id="edit-grade" name="grade" required>
+            </div>
+            <div class="form-group">
+                <label for="edit-isFeesPaid">Fees Paid?</label>
+                <select id="edit-isFeesPaid" name="isFeesPaid">
+                    <option value="false">No</option>
+                    <option value="true">Yes</option>
+                </select>
+            </div>
+            <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
+                <button type="button" class="secondary" onclick="closeEditStudentModal()">Cancel</button>
+                <button type="submit">Update</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/students.js"></script>
+</body>
+
+</html>
